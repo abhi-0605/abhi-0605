@@ -60,7 +60,7 @@
 
 ## 🎯 GitHub Goals 2026
 
-- ✅ Solve **1000+ DSA problems**
+- ✅ Solve **500+ DSA problems**
 - ✅ Contribute to **open-source projects**
 - ✅ Build **production-ready full-stack applications**
 - ✅ Strengthen **backend and system design skills**
