@@ -83,15 +83,21 @@ int main() {
 
 ---
 
+
+
+
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=abhi-0605&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhi-0605&theme=tokyonight&hide_border=true" height="165" />
-
+  <!-- <a href="https://github.com/abhi-0605">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=abhi-0605&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"  />
+  </a> -->
+  <a href="https://github.com/abhi-0605">
+    <img height="180" src="https://streak-stats.demolab.com?user=abhi-0605&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </a>
 </div>
+
+
 
 ---
 
